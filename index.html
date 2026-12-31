@@ -1,22 +1,35 @@
 <!DOCTYPE html>
 <html lang="ur"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>King Bhai - Happy New Year Wish Website</title>
-<meta name="description" content="King Bhai Happy New Year Wish Website. Apny doston k liye naam wala surprise wish link banao.">
+<title>Tumhare liye ek surprise hai!</title>
+<meta name="description" content="Kholo aur dekho kisne bheja hai. Apne naam ki wish bhi banao, free.">
+<meta property="og:title" content="Tumhare liye ek surprise hai!">
+<meta property="og:description" content="Kholo aur dekho kisne bheja hai. Apne naam ki wish bhi banao, free.">
+<meta property="og:image" content="https://em-content.zobj.net/source/apple/391/wrapped-gift_1f381.png">
 <style>
-body{margin:0;font-family:Arial;background:radial-gradient(circle at top,#3b0764,#090014);color:#fff;text-align:center;min-height:100vh;padding:20px;box-sizing:border-box}
-h1{color:#ffd700;font-size:38px}.card{background:#ffffff18;border:1px solid #ffd70066;border-radius:20px;padding:22px;max-width:480px;margin:20px auto}
-input,textarea{width:92%;padding:14px;margin:8px 0;border-radius:12px;border:0;font-size:17px}
-button,a.btn{display:block;width:92%;margin:12px auto;padding:15px;border:0;border-radius:14px;background:#ffd700;color:#000;font-size:18px;font-weight:bold;text-decoration:none;cursor:pointer}
-.green{background:#25d366!important;color:#fff!important}.hide{display:none}
-#gift{font-size:90px;cursor:pointer;animation:b 1s infinite alternate}@keyframes b{to{transform:scale(1.15)}}
-.balloon{font-size:65px;cursor:pointer;margin:8px}.big{font-size:42px;color:#ffd700;font-weight:bold}
+body{margin:0;font-family:Arial;background:radial-gradient(circle at top,#073b4c,#02141d);color:#fff;text-align:center;min-height:100vh;padding:18px;box-sizing:border-box;overflow-x:hidden}
+.logo{color:#ffb703;font-size:28px;font-weight:bold;text-align:left}
+#timer{margin:8px}.hide{display:none!important}
+h2{font-size:32px;line-height:1.3}.gold{color:#ffb703}
+.card{max-width:500px;margin:25px auto}
+button,a.btn{display:block;width:92%;margin:14px auto;padding:16px;border:0;border-radius:16px;background:linear-gradient(#ffd60a,#ff9500);color:#000;font-size:19px;font-weight:bold;text-decoration:none;cursor:pointer}
+.green{background:#25d366!important;color:#fff!important}
+input,textarea{width:92%;padding:15px;margin:8px 0;border-radius:12px;border:0;font-size:17px}
+#gift{font-size:170px;cursor:pointer;animation:b .8s infinite alternate}@keyframes b{to{transform:scale(1.08) rotate(2deg)}}
+.bal{font-size:85px;cursor:pointer;display:inline-block;margin:4px}
+.num{font-size:85px;color:#ffb703;font-weight:bold;display:inline-block;width:22%}
+#scratchWrap{position:relative;width:92%;height:220px;margin:20px auto;border-radius:20px;overflow:hidden;background:#fff3c4;color:#331a00}
+#scratchText{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;font-size:26px;font-weight:bold}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#count{font-size:160px;color:#ffb703;font-weight:bold;margin-top:120px}
+.big{font-size:95px;color:#ffb703;font-weight:bold;line-height:1}
+.fw{position:fixed;font-size:45px;animation:up 2s infinite}@keyframes up{0%{transform:translateY(100vh)}100%{transform:translateY(-20vh);opacity:0}}
 </style></head><body>
-<h1>👑 King Bhai</h1><p>Happy New Year Wish Website 🎆</p>
+<div class="logo">KingBhai 👑</div><div id="timer"></div>
 
 <div id="gate" class="card">
-<h2>Pehly WhatsApp Channel Join Kro</h2>
-<p>King Bhai ki site use krny sy pehly channel join kro 👑</p>
+<h2>Pehly WhatsApp Channel<br>Join Kro 👑</h2>
+<p>Surprise kholny sy pehly King Bhai ka channel join kro</p>
 <a class="btn green" href="https://whatsapp.com/channel/0029VbE78bBJkK731GAdj82j" target="_blank">Channel Join Kro</a>
 <button onclick="enter()">Join Kr Liya, Aagy Barho</button>
 </div>
@@ -25,26 +38,37 @@ button,a.btn{display:block;width:92%;margin:12px auto;padding:15px;border:0;bord
 <h2>🎆 New Year Wish Banao</h2>
 <input id="from" placeholder="Tumhara naam">
 <input id="to" placeholder="Dost ka naam">
-<textarea id="msg" placeholder="Apna message likho">Happy New Year 2027! Allah tumhy khush rakhy 🤍</textarea>
+<textarea id="msg">Happy New Year 2027! Allah tumhy khush rakhy 🤍</textarea>
 <button onclick="make()">Link Banao 🔗</button>
 <textarea id="out" class="hide" readonly></textarea>
 <button id="copy" class="hide" onclick="navigator.clipboard.writeText(out.value);alert('Link copy ho gaya')">Link Copy Kro</button>
 </div>
 
-<div id="wish" class="card hide">
-<h2 id="wt"></h2><p id="wm"></p>
-<div id="gift" onclick="openGift()">🎁</div><p>Gift py click kro</p>
-<div id="baloons" class="hide"><p>Sary balloon phoro 🎈</p>
-<span class="balloon" onclick="pop(this)">🎈</span><span class="balloon" onclick="pop(this)">🎈</span><span class="balloon" onclick="pop(this)">🎈</span><span class="balloon" onclick="pop(this)">🎈</span></div>
-<div id="final" class="hide"><div class="big" id="count">3</div><div id="ny" class="hide"><div class="big">🎆 Happy New Year 2027 🎆</div><p id="fm"></p>
-<a class="btn" href="./">Tum Bhi Wish Banao 👑</a></div></div>
-</div>
+<div id="s1" class="card hide"><h2 id="t1"></h2><div id="gift" onclick="show('s2')">🎁</div><p>Gift par tap karke kholo</p></div>
+
+<div id="s2" class="card hide"><h2>Chaaron gubbare phodo</h2><div id="bals"></div><p>Har gubbare mein kuch chhupa hai</p></div>
+
+<div id="s3" class="card hide"><h2>Scratch karo, dekho<br>2027 mein kya hoga</h2>
+<div id="scratchWrap"><div id="scratchText"><small>Tumhara 2027</small><span id="fortune"></span></div><canvas id="cv" width="450" height="220"></canvas></div>
+<p>Ye sirf mazze ke liye hai</p><button onclick="countdown()">Aage ek aur surprise</button></div>
+
+<div id="s4" class="hide"><div id="count">3</div></div>
+
+<div id="s5" class="card hide"><p id="t5"></p><div class="big">2027</div><h2 class="gold">Happy New Year!</h2><p id="m5"></p>
+<a class="btn" href="./">Apne naam se banao, free</a></div>
 
 <script>
-let popped=0,data=null;
-try{data=JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(3)))))}catch(e){}
-function enter(){gate.classList.add('hide');if(data){wish.classList.remove('hide');wt.textContent=data.to+', '+data.from+' ne tumhary liye surprise bheja ha 🎁';wm.textContent=data.msg}else maker.classList.remove('hide')}
-function make(){let d={from:from.value||'King Bhai',to:to.value||'Dost',msg:msg.value};let link=location.origin+location.pathname+'#w-'+btoa(unescape(encodeURIComponent(JSON.stringify(d))));out.value=link;out.classList.remove('hide');copy.classList.remove('hide')}
-function openGift(){gift.classList.add('hide');baloons.classList.remove('hide')}
-function pop(e){e.textContent='💥';e.onclick=null;if(++popped==4){baloons.classList.add('hide');final.classList.remove('hide');let n=3;let t=setInterval(()=>{n--;if(n==0){clearInterval(t);count.classList.add('hide');ny.classList.remove('hide');fm.textContent=data.msg+' - '+data.from}else count.textContent=n},800)}}
+let data=null,popped=0;
+try{data=JSON.parse(decodeURIComponent(escape(atob(location.hash.split('#w-')[1]))))}catch(e){}
+setInterval(()=>{let d=new Date(new Date().getFullYear()+1,0,1)-new Date();let h=String(Math.floor(d/36e5)).padStart(2,'0'),m=String(Math.floor(d/6e4)%60).padStart(2,'0'),s=String(Math.floor(d/1e3)%60).padStart(2,'0');timer.textContent='New Year mein '+h+':'+m+':'+s},1000);
+function show(id){['gate','maker','s1','s2','s3','s4','s5'].forEach(x=>document.getElementById(x).classList.add('hide'));document.getElementById(id).classList.remove('hide');if(id=='s3')initScratch()}
+function enter(){if(!data)return show('maker');t1.innerHTML=data.to+' ❤️, '+data.from+' ne tumhare liye New Year ka surprise bheja hai';show('s1')}
+function make(){let d={from:from.value||'King Bhai',to:to.value||'Dost',msg:msg.value};out.value=location.origin+location.pathname+'?v=3#w-'+btoa(unescape(encodeURIComponent(JSON.stringify(d))));out.classList.remove('hide');copy.classList.remove('hide')}
+['🟡','🩷','🩵','⚪'].forEach((e,i)=>{let s=document.createElement('span');s.className='bal';s.textContent='🎈';s.onclick=()=>{s.outerHTML='<span class=num>'+'2027'[i]+'</span>';if(++popped==4)setTimeout(()=>show('s3'),900)};bals.appendChild(s)});
+let fortunes=['Jiska message nahi aata, uska khud aayega!','2027 mein paisa aur khushi dono aayenge!','Tumhari mehnat rang layegi, InshaAllah!','Ek bari khushkhabri tumhara intezar kar rahi hai!'];
+fortune.textContent=fortunes[Math.floor(Math.random()*fortunes.length)];
+function initScratch(){let c=cv,x=c.getContext('2d');x.fillStyle='#f5b301';x.fillRect(0,0,450,220);x.fillStyle='#331a00';x.font='bold 30px Arial';x.textAlign='center';x.fillText('Yahan ungli ragdo',225,115);x.globalCompositeOperation='destination-out';
+let draw=e=>{let r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e;x.beginPath();x.arc((p.clientX-r.left)*450/r.width,(p.clientY-r.top)*220/r.height,38,0,7);x.fill()};
+c.onpointermove=e=>{if(e.buttons)draw(e)};c.ontouchmove=draw}
+function countdown(){show('s4');let n=3;count.textContent=n;let t=setInterval(()=>{n--;if(n==0){clearInterval(t);t5.innerHTML=data.to+' ❤️ ke liye,<br><b class=gold style=font-size:34px>'+data.from+'</b><br>ki taraf se';m5.textContent=data.msg;show('s5');for(let i=0;i<18;i++){let f=document.createElement('div');f.className='fw';f.textContent='🎆';f.style.left=Math.random()*95+'vw';f.style.animationDelay=Math.random()*2+'s';document.body.appendChild(f)}}else count.textContent=n},900)}
 </script></body></html>
