@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ur"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,68 +8,74 @@
 <meta property="og:description" content="Kholo aur dekho kisne bheja hai. Apne naam ki wish bhi banao, free.">
 <meta property="og:image" content="https://em-content.zobj.net/source/apple/391/wrapped-gift_1f381.png">
 <style>
-body{margin:0;font-family:Arial;background:radial-gradient(circle at top,#073b4c,#02141d);color:#fff;text-align:center;min-height:100vh;padding:18px;box-sizing:border-box;overflow-x:hidden}
-.logo{color:#ffb703;font-size:28px;font-weight:bold;text-align:left}
-#timer{margin:8px}.hide{display:none!important}
-h2{font-size:32px;line-height:1.3}.gold{color:#ffb703}
-.card{max-width:500px;margin:25px auto}
-button,a.btn{display:block;width:92%;margin:14px auto;padding:16px;border:0;border-radius:16px;background:linear-gradient(#ffd60a,#ff9500);color:#000;font-size:19px;font-weight:bold;text-decoration:none;cursor:pointer}
-.green{background:#25d366!important;color:#fff!important}
-input,textarea{width:92%;padding:15px;margin:8px 0;border-radius:12px;border:0;font-size:17px}
-#gift{font-size:170px;cursor:pointer;animation:b .8s infinite alternate}@keyframes b{to{transform:scale(1.08) rotate(2deg)}}
-.bal{font-size:85px;cursor:pointer;display:inline-block;margin:4px}
-.num{font-size:85px;color:#ffb703;font-weight:bold;display:inline-block;width:22%}
-#scratchWrap{position:relative;width:92%;height:220px;margin:20px auto;border-radius:20px;overflow:hidden;background:#fff3c4;color:#331a00}
-#scratchText{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;font-size:26px;font-weight:bold}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at 50% 35%,#0b556e,#02141d 70%);color:#fff;text-align:center;min-height:100vh;padding:16px;overflow-x:hidden}
+.top{display:flex;justify-content:space-between;align-items:center}.logo{color:#ffb703;font-size:28px;font-weight:900}
+.pill{border:1px solid #ffffff55;border-radius:30px;padding:8px 16px}
+#timer{margin:10px;font-size:17px}.hide{display:none!important}
+.card{max-width:520px;margin:28px auto}h2{font-size:34px;line-height:1.35;margin:18px 0}
+button,a.btn{display:block;width:94%;margin:14px auto;padding:17px;border:0;border-radius:16px;background:linear-gradient(#ffd60a,#ff9500);color:#201200;font-size:20px;font-weight:900;text-decoration:none;cursor:pointer}
+.green{background:#25d366!important;color:#fff!important}.ghost{background:#ffffff10!important;color:#fff!important;border:1px solid #ffffff55!important}
+input,textarea{width:94%;padding:16px;margin:8px 0;border-radius:14px;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font-size:18px}
+#giftWrap{position:relative;padding:35px 0;background:repeating-conic-gradient(from 0deg at 50% 50%,#ffb70322 0 8deg,transparent 8deg 18deg);border-radius:50%}
+#gift{font-size:190px;line-height:1;cursor:pointer;animation:b .8s infinite alternate;filter:drop-shadow(0 18px 25px #0008)}
+@keyframes b{to{transform:scale(1.06) rotate(2deg)}}
+.bals{display:flex;justify-content:center;gap:14px;margin:55px 0}
+.bal{width:20vw;max-width:95px;height:25vw;max-height:120px;border-radius:50%;cursor:pointer;position:relative;box-shadow:inset -14px -12px 25px #0003,inset 14px 14px 22px #fff9}
+.bal:after{content:"";position:absolute;left:50%;top:100%;width:2px;height:65px;background:#fff;transform:rotate(4deg)}
+.num{width:20vw;max-width:95px;font-size:72px;color:#ffb703;font-weight:900;text-shadow:0 4px #7a4b00}
+#scratchWrap{position:relative;width:94%;height:230px;margin:22px auto;border-radius:24px;overflow:hidden;background:#fff0bd;color:#331a00}
+#scratchText{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px;font-size:28px;font-weight:900}
 canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
-#count{font-size:160px;color:#ffb703;font-weight:bold;margin-top:120px}
-.big{font-size:95px;color:#ffb703;font-weight:bold;line-height:1}
-.fw{position:fixed;font-size:45px;animation:up 2s infinite}@keyframes up{0%{transform:translateY(100vh)}100%{transform:translateY(-20vh);opacity:0}}
+#count{font-size:190px;color:#ffb703;font-weight:900;margin-top:28vh;text-shadow:0 8px #7a4b00}
+.big{font-size:105px;color:#ffb703;font-weight:900;line-height:1;text-shadow:0 6px #7a4b00}
+.gold{color:#ffb703}.foot{position:fixed;left:10px;right:10px;bottom:10px;background:#000a;border-radius:16px;padding:12px;font-size:14px}
+.fw{position:fixed;top:-40px;font-size:48px;animation:fall 2.6s linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh);opacity:0}}
 </style></head><body>
-<div class="logo">KingBhai 👑</div><div id="timer"></div>
+<div class="top"><div class="logo">KingBhai 👑</div><div class="pill">اردو 🔊</div></div>
+<div id="timer"></div>
 
-<div id="gate" class="card">
-<h2>Pehly WhatsApp Channel<br>Join Kro 👑</h2>
+<div id="gate" class="card"><h2>Pehly WhatsApp Channel<br>Join Kro 👑</h2>
 <p>Surprise kholny sy pehly King Bhai ka channel join kro</p>
 <a class="btn green" href="https://whatsapp.com/channel/0029VbE78bBJkK731GAdj82j" target="_blank">Channel Join Kro</a>
-<button onclick="enter()">Join Kr Liya, Aagy Barho</button>
-</div>
+<button onclick="enter()">Join Kr Liya, Aagy Barho</button></div>
 
-<div id="maker" class="card hide">
-<h2>🎆 New Year Wish Banao</h2>
-<input id="from" placeholder="Tumhara naam">
-<input id="to" placeholder="Dost ka naam">
+<div id="maker" class="card hide"><h2>🎆 Apne naam ki<br>New Year Wish Banao</h2>
+<input id="from" placeholder="Apna naam likho, jaise King">
+<input id="to" placeholder="Dost ka naam, jaise Ali">
 <textarea id="msg">Happy New Year 2027! Allah tumhy khush rakhy 🤍</textarea>
 <button onclick="make()">Link Banao 🔗</button>
 <textarea id="out" class="hide" readonly></textarea>
-<button id="copy" class="hide" onclick="navigator.clipboard.writeText(out.value);alert('Link copy ho gaya')">Link Copy Kro</button>
-</div>
+<button id="copy" class="hide" onclick="navigator.clipboard.writeText(out.value);alert('Link copy ho gaya, dost ko bhej do')">Link Copy Kro</button></div>
 
-<div id="s1" class="card hide"><h2 id="t1"></h2><div id="gift" onclick="show('s2')">🎁</div><p>Gift par tap karke kholo</p></div>
+<div id="s1" class="card hide"><h2 id="t1"></h2><div id="giftWrap"><div id="gift" onclick="show('s2')">🎁</div></div><p>Gift par tap karke kholo</p></div>
 
-<div id="s2" class="card hide"><h2>Chaaron gubbare phodo</h2><div id="bals"></div><p>Har gubbare mein kuch chhupa hai</p></div>
+<div id="s2" class="card hide"><h2>Chaaron gubbare phodo</h2><div class="bals" id="bals"></div><p style="margin-top:85px">Har gubbare mein kuch chhupa hai</p></div>
 
 <div id="s3" class="card hide"><h2>Scratch karo, dekho<br>2027 mein kya hoga</h2>
-<div id="scratchWrap"><div id="scratchText"><small>Tumhara 2027</small><span id="fortune"></span></div><canvas id="cv" width="450" height="220"></canvas></div>
-<p>Ye sirf mazze ke liye hai</p><button onclick="countdown()">Aage ek aur surprise</button></div>
+<div id="scratchWrap"><div id="scratchText"><small style="font-weight:normal;font-size:18px">Tumhara 2027</small><span id="fortune"></span></div><canvas id="cv" width="470" height="230"></canvas></div>
+<p>Bhavishyavani sirf mazze ke liye hai</p><button onclick="countdown()">Aage ek aur surprise</button></div>
 
 <div id="s4" class="hide"><div id="count">3</div></div>
 
-<div id="s5" class="card hide"><p id="t5"></p><div class="big">2027</div><h2 class="gold">Happy New Year!</h2><p id="m5"></p>
-<a class="btn" href="./">Apne naam se banao, free</a></div>
+<div id="s5" class="card hide"><p id="t5" style="font-size:22px"></p><div class="big">2027</div><h2 class="gold">Happy New Year!</h2><p id="m5" style="font-size:20px"></p>
+<a class="btn" href="./?v=4">Apne naam se banao, free</a>
+<a class="btn ghost" href="https://whatsapp.com/channel/0029VbE78bBJkK731GAdj82j" target="_blank">King Bhai Channel Join Kro 👑</a></div>
+
+<div class="foot">Naam aur message sirf link ke andar rehte hain, hum unhe save nahi karte.<br><b>King Bhai 👑 kingbhai666.github.io</b></div>
 
 <script>
 let data=null,popped=0;
 try{data=JSON.parse(decodeURIComponent(escape(atob(location.hash.split('#w-')[1]))))}catch(e){}
-setInterval(()=>{let d=new Date(new Date().getFullYear()+1,0,1)-new Date();let h=String(Math.floor(d/36e5)).padStart(2,'0'),m=String(Math.floor(d/6e4)%60).padStart(2,'0'),s=String(Math.floor(d/1e3)%60).padStart(2,'0');timer.textContent='New Year mein '+h+':'+m+':'+s},1000);
+setInterval(()=>{let d=new Date(2027,0,1)-new Date();if(d<0)d=0;let h=String(Math.floor(d/36e5)).padStart(2,'0'),m=String(Math.floor(d/6e4)%60).padStart(2,'0'),s=String(Math.floor(d/1e3)%60).padStart(2,'0');timer.textContent='New Year mein '+h+':'+m+':'+s},500);
 function show(id){['gate','maker','s1','s2','s3','s4','s5'].forEach(x=>document.getElementById(x).classList.add('hide'));document.getElementById(id).classList.remove('hide');if(id=='s3')initScratch()}
-function enter(){if(!data)return show('maker');t1.innerHTML=data.to+' ❤️, '+data.from+' ne tumhare liye New Year ka surprise bheja hai';show('s1')}
-function make(){let d={from:from.value||'King Bhai',to:to.value||'Dost',msg:msg.value};out.value=location.origin+location.pathname+'?v=3#w-'+btoa(unescape(encodeURIComponent(JSON.stringify(d))));out.classList.remove('hide');copy.classList.remove('hide')}
-['🟡','🩷','🩵','⚪'].forEach((e,i)=>{let s=document.createElement('span');s.className='bal';s.textContent='🎈';s.onclick=()=>{s.outerHTML='<span class=num>'+'2027'[i]+'</span>';if(++popped==4)setTimeout(()=>show('s3'),900)};bals.appendChild(s)});
-let fortunes=['Jiska message nahi aata, uska khud aayega!','2027 mein paisa aur khushi dono aayenge!','Tumhari mehnat rang layegi, InshaAllah!','Ek bari khushkhabri tumhara intezar kar rahi hai!'];
-fortune.textContent=fortunes[Math.floor(Math.random()*fortunes.length)];
-function initScratch(){let c=cv,x=c.getContext('2d');x.fillStyle='#f5b301';x.fillRect(0,0,450,220);x.fillStyle='#331a00';x.font='bold 30px Arial';x.textAlign='center';x.fillText('Yahan ungli ragdo',225,115);x.globalCompositeOperation='destination-out';
-let draw=e=>{let r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e;x.beginPath();x.arc((p.clientX-r.left)*450/r.width,(p.clientY-r.top)*220/r.height,38,0,7);x.fill()};
-c.onpointermove=e=>{if(e.buttons)draw(e)};c.ontouchmove=draw}
-function countdown(){show('s4');let n=3;count.textContent=n;let t=setInterval(()=>{n--;if(n==0){clearInterval(t);t5.innerHTML=data.to+' ❤️ ke liye,<br><b class=gold style=font-size:34px>'+data.from+'</b><br>ki taraf se';m5.textContent=data.msg;show('s5');for(let i=0;i<18;i++){let f=document.createElement('div');f.className='fw';f.textContent='🎆';f.style.left=Math.random()*95+'vw';f.style.animationDelay=Math.random()*2+'s';document.body.appendChild(f)}}else count.textContent=n},900)}
+function enter(){if(!data)return show('maker');t1.innerHTML=data.to+' 🫴 ❤️, '+data.from+' 🫴💞 ne tumhare liye New Year ka surprise bheja hai';show('s1')}
+function make(){let d={from:from.value||'King Bhai',to:to.value||'Dost',msg:msg.value};out.value=location.origin+location.pathname+'?v=4#w-'+btoa(unescape(encodeURIComponent(JSON.stringify(d))));out.classList.remove('hide');copy.classList.remove('hide')}
+['#ffc300','#ff8fab','#48cae4','#fff3d6'].forEach((c,i)=>{let s=document.createElement('div');s.className='bal';s.style.background=c;s.onclick=()=>{s.outerHTML='<div class=num>'+'2027'[i]+'</div>';if(++popped==4)setTimeout(()=>show('s3'),1000)};bals.appendChild(s)});
+let f=['Jiska message nahi aata, uska khud aayega!','2027 mein paisa aur khushi dono aayenge!','Tumhari mehnat rang layegi, InshaAllah!','Ek bari khushkhabri tumhara intezar kar rahi hai!'];
+fortune.textContent=f[Math.floor(Math.random()*f.length)];
+function initScratch(){let c=cv,x=c.getContext('2d');let g=x.createLinearGradient(0,0,470,230);g.addColorStop(0,'#ffe08a');g.addColorStop(.5,'#f5b301');g.addColorStop(1,'#ffcf4d');x.globalCompositeOperation='source-over';x.fillStyle=g;x.fillRect(0,0,470,230);x.fillStyle='#331a00';x.font='bold 32px Arial';x.textAlign='center';x.fillText('Yahan ungli ragdo',235,122);x.globalCompositeOperation='destination-out';
+let draw=e=>{let r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e;x.beginPath();x.arc((p.clientX-r.left)*470/r.width,(p.clientY-r.top)*230/r.height,42,0,7);x.fill()};
+c.onpointermove=e=>{if(e.buttons)draw(e)};c.ontouchmove=draw;c.onpointerdown=draw}
+function countdown(){show('s4');let n=3;count.textContent=n;let t=setInterval(()=>{n--;if(n==0){clearInterval(t);t5.innerHTML=data.to+' 🫴 ❤️ ke liye,<br><b class=gold style=font-size:40px>'+data.from+' 🫴💛</b><br>ki taraf se';m5.textContent=data.msg;show('s5');for(let i=0;i<22;i++){let e=document.createElement('div');e.className='fw';e.textContent=['🎆','🎇','✨'][i%3];e.style.left=Math.random()*95+'vw';e.style.animationDelay=Math.random()*2+'s';document.body.appendChild(e)}}else count.textContent=n},900)}
 </script></body></html>
