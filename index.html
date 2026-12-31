@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ur"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>King Bhai - Happy New Year Wish Website</title>
+<meta name="description" content="King Bhai Happy New Year Wish Website. Apny doston k liye naam wala surprise wish link banao.">
+<style>
+body{margin:0;font-family:Arial;background:radial-gradient(circle at top,#3b0764,#090014);color:#fff;text-align:center;min-height:100vh;padding:20px;box-sizing:border-box}
+h1{color:#ffd700;font-size:38px}.card{background:#ffffff18;border:1px solid #ffd70066;border-radius:20px;padding:22px;max-width:480px;margin:20px auto}
+input,textarea{width:92%;padding:14px;margin:8px 0;border-radius:12px;border:0;font-size:17px}
+button,a.btn{display:block;width:92%;margin:12px auto;padding:15px;border:0;border-radius:14px;background:#ffd700;color:#000;font-size:18px;font-weight:bold;text-decoration:none;cursor:pointer}
+.green{background:#25d366!important;color:#fff!important}.hide{display:none}
+#gift{font-size:90px;cursor:pointer;animation:b 1s infinite alternate}@keyframes b{to{transform:scale(1.15)}}
+.balloon{font-size:65px;cursor:pointer;margin:8px}.big{font-size:42px;color:#ffd700;font-weight:bold}
+</style></head><body>
+<h1>👑 King Bhai</h1><p>Happy New Year Wish Website 🎆</p>
+
+<div id="gate" class="card">
+<h2>Pehly WhatsApp Channel Join Kro</h2>
+<p>King Bhai ki site use krny sy pehly channel join kro 👑</p>
+<a class="btn green" href="https://whatsapp.com/channel/0029VbE78bBJkK731GAdj82j" target="_blank">Channel Join Kro</a>
+<button onclick="enter()">Join Kr Liya, Aagy Barho</button>
+</div>
+
+<div id="maker" class="card hide">
+<h2>🎆 New Year Wish Banao</h2>
+<input id="from" placeholder="Tumhara naam">
+<input id="to" placeholder="Dost ka naam">
+<textarea id="msg" placeholder="Apna message likho">Happy New Year 2027! Allah tumhy khush rakhy 🤍</textarea>
+<button onclick="make()">Link Banao 🔗</button>
+<textarea id="out" class="hide" readonly></textarea>
+<button id="copy" class="hide" onclick="navigator.clipboard.writeText(out.value);alert('Link copy ho gaya')">Link Copy Kro</button>
+</div>
+
+<div id="wish" class="card hide">
+<h2 id="wt"></h2><p id="wm"></p>
+<div id="gift" onclick="openGift()">🎁</div><p>Gift py click kro</p>
+<div id="baloons" class="hide"><p>Sary balloon phoro 🎈</p>
+<span class="balloon" onclick="pop(this)">🎈</span><span class="balloon" onclick="pop(this)">🎈</span><span class="balloon" onclick="pop(this)">🎈</span><span class="balloon" onclick="pop(this)">🎈</span></div>
+<div id="final" class="hide"><div class="big" id="count">3</div><div id="ny" class="hide"><div class="big">🎆 Happy New Year 2027 🎆</div><p id="fm"></p>
+<a class="btn" href="./">Tum Bhi Wish Banao 👑</a></div></div>
+</div>
+
+<script>
+let popped=0,data=null;
+try{data=JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(3)))))}catch(e){}
+function enter(){gate.classList.add('hide');if(data){wish.classList.remove('hide');wt.textContent=data.to+', '+data.from+' ne tumhary liye surprise bheja ha 🎁';wm.textContent=data.msg}else maker.classList.remove('hide')}
+function make(){let d={from:from.value||'King Bhai',to:to.value||'Dost',msg:msg.value};let link=location.origin+location.pathname+'#w-'+btoa(unescape(encodeURIComponent(JSON.stringify(d))));out.value=link;out.classList.remove('hide');copy.classList.remove('hide')}
+function openGift(){gift.classList.add('hide');baloons.classList.remove('hide')}
+function pop(e){e.textContent='💥';e.onclick=null;if(++popped==4){baloons.classList.add('hide');final.classList.remove('hide');let n=3;let t=setInterval(()=>{n--;if(n==0){clearInterval(t);count.classList.add('hide');ny.classList.remove('hide');fm.textContent=data.msg+' - '+data.from}else count.textContent=n},800)}}
+</script></body></html>
